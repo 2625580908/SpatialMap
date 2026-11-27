@@ -1,0 +1,2 @@
+# Store large local Unity package archives in Git LFS.
+Packages/*.tgz filter=lfs diff=lfs merge=lfs -text

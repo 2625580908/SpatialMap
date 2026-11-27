@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1c8faab5bec3c094c8e7dbb20780e3e4, type: 3}
+  m_Name: GeoSandboxNationalSearchSettings
+  m_EditorClassIdentifier: 
+  provider: 2
+  domesticTilesetUrl: https://tiles.geovisearth.com/base/v1/whitemodel/earth/tileset.json
+  domesticAddressSearch: 1
+  domesticCoverageRadiusMeters: 287
+  domesticAttribution: "\u661F\u56FE\u5730\u7403\u5EFA\u7B51\u767D\u6A21 \xB7 \u663E\u793A\u8303\u56F4\u4EE5\u5DF2\u6388\u6743\u670D\u52A1\u7684\u5B9E\u9645\u8986\u76D6\u4E3A\u51C6"
+  googleMapsKey: 
+  googleGeocodingKey: 
+  cesiumIonToken: 
+  cesiumIonAssetId: 2275207
+  initialPlace: "\u5317\u4EAC"
+  initialLatitude: 39.9042
+  initialLongitude: 116.4074
+  initialHeight: 40
+  areaWidthMeters: 2000
+  tabletopWidthMeters: 1.2
+  screenSpaceError: 8
+  simultaneousLoads: 8
+  cacheMegabytes: 256
+  autoSampleHeight: 1

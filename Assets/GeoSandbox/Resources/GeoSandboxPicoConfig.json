@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "targetEnvironment": "PICO_SPATIAL",
+  "provider": "CesiumIon",
+  "cesiumIonToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJub25jZSI6ImxjMzBNbkYyZ1hZdE92cnAiLCJqdGkiOiIzYTMxNmRiZC1jNDIwLTRjOWUtYTE2ZC05ZmNkYWRiNDMyOWYiLCJpZCI6NTQzNzYwLCJzdWIiOiJHdWFuWWFvIiwiaXNzIjoiaHR0cHM6Ly9hcGkuY2VzaXVtLmNvbSIsImF1ZCI6Ik1SLU1hcC1TYW5kYm94IiwiaWF0IjoxNzkzOTU2OTA4fQ.tVDAI_WIxwl6mzwnYR9XVFaQgtHSXN_0jwHynSd5gMQ",
+  "cesiumIonAssetId": 2275207,
+  "pico": {
+    "platform": "Android",
+    "architecture": "ARM64",
+    "scriptingBackend": "IL2CPP",
+    "graphicsApi": "Vulkan",
+    "minSdkVersion": 29,
+    "spaceType": "Unconstrained",
+    "enableSpatialAdapter": true
+  }
+}

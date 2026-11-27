@@ -1,0 +1,5 @@
+<linker>
+  <assembly fullname="ByteDance.PICO.SpatialAdapter.Runtime">
+    <type fullname="ByteDance.PICO.SpatialAdapter.Component.SpatialAdapterNativeText" preserve="all" />
+  </assembly>
+</linker>

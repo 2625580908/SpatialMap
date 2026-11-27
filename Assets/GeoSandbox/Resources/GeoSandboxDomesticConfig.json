@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 2,
+  "tiandituKey": "c97407875a1a052cc0fb3c235f98a20e",
+  "geovisToken": "f6f129ec34ed51d4f789c5a55d9b2a1679374a00c4cd71194292be74cfd1c3c3",
+  "tilesetUrl": "https://tiles.geovisearth.com/base/v1/whitemodel/earth/tileset.json",
+  "allowedTileHosts": ["tiles.geovisearth.com", "api.open.geovisearth.com"],
+  "initialPlace": "北京",
+  "initialLatitude": 39.9042,
+  "initialLongitude": 116.4074,
+  "initialHeight": 40,
+  "areaWidthMeters": 2000,
+  "attribution": "星图地球建筑白模 · 显示范围以已授权服务的实际覆盖为准"
+}

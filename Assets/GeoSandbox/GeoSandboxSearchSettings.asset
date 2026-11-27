@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1c8faab5bec3c094c8e7dbb20780e3e4, type: 3}
+  m_Name: GeoSandboxSearchSettings
+  m_EditorClassIdentifier: 
+  provider: 1
+  domesticTilesetUrl: https://data.mars3d.cn/3dtiles/qx-dyt/tileset.json
+  domesticCoverageRadiusMeters: 287
+  domesticAttribution: "Mars3D \u516C\u5F00 3D \u793A\u4F8B \xB7 \u4EC5\u8986\u76D6\u793A\u4F8B\u533A\u57DF"
+  googleMapsKey: 
+  googleGeocodingKey: 
+  cesiumIonToken: 
+  cesiumIonAssetId: 2275207
+  initialPlace: Tokyo Station
+  initialLatitude: 35.681236
+  initialLongitude: 139.767125
+  initialHeight: 40
+  areaWidthMeters: 2000
+  tabletopWidthMeters: 1.2
+  screenSpaceError: 8
+  simultaneousLoads: 8
+  cacheMegabytes: 256
+  autoSampleHeight: 1

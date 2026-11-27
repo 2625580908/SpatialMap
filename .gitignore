@@ -1,0 +1,63 @@
+# Unity generated caches and local state
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Build output (keep native libraries and plugins inside Assets)
+/[Bb]uild/
+/[Bb]uilds/
+/*.apk
+/*.aab
+/*.unitypackage
+
+# Unity crash reports and generated diagnostics
+/sysinfo.txt
+/crashlytics-build.properties
+/[Aa]ssets/Plugins/Editor/JetBrains*
+/[Aa]ssets/Plugins/Editor/JetBrains*.meta
+
+# IDE and automatically generated solution/project files
+/.vs/
+/.idea/
+/.vscode/
+/.gradle/
+/*.csproj
+/*.unityproj
+/*.sln
+/*.slnx
+/*.suo
+/*.user
+/*.userprefs
+/*.pidb
+/*.booproj
+/*.svd
+/*.pdb
+/*.mdb
+/*.opendb
+/*.VC.db
+
+# Temporary files and operating system clutter
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Python tool caches
+__pycache__/
+*.pyc
+*.pyo
+
+# Local preview / headset screenshots
+/.screenshots/
+/GeoSandbox-*.png
+/.uploads/
+
+# Keep Assets (including .meta), Packages and ProjectSettings in Git.

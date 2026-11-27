@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1c8faab5bec3c094c8e7dbb20780e3e4, type: 3}
+  m_Name: GeoSandboxDomesticSearchSettings
+  m_EditorClassIdentifier: 
+  provider: 2
+  domesticTilesetUrl: https://data.mars3d.cn/3dtiles/qx-teh/tileset.json
+  domesticAddressSearch: 1
+  domesticCoverageRadiusMeters: 287
+  domesticAttribution: "Mars3D \u5408\u80A5\u5C40\u90E8\u5B9E\u666F\u516C\u5F00\u793A\u4F8B
+    \xB7 \u4EC5\u8986\u76D6\u8FD9\u4E00\u5C0F\u5757\u533A\u57DF"
+  googleMapsKey: 
+  googleGeocodingKey: 
+  cesiumIonToken: 
+  cesiumIonAssetId: 2275207
+  initialPlace: "\u5408\u80A5\u5B9E\u666F\u793A\u4F8B"
+  initialLatitude: 31.818072703007665
+  initialLongitude: 117.21842004020776
+  initialHeight: 30
+  areaWidthMeters: 2000
+  tabletopWidthMeters: 1.2
+  screenSpaceError: 8
+  simultaneousLoads: 8
+  cacheMegabytes: 256
+  autoSampleHeight: 1

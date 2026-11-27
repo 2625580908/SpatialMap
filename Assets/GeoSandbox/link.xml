@@ -1,0 +1,7 @@
+<linker>
+  <assembly fullname="CesiumForUnity">
+    <type fullname="CesiumForUnity.CesiumCreditSystem" preserve="all" />
+    <type fullname="CesiumForUnity.CesiumCredit" preserve="all" />
+    <type fullname="CesiumForUnity.CesiumCreditComponent" preserve="all" />
+  </assembly>
+</linker>

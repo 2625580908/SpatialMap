@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.tripounity.picker">
+  <uses-permission android:name="android.permission.INTERNET"/>
+  <application>
+    <activity android:name="com.tripounity.TripoTextActivity"
+      android:exported="false" android:theme="@android:style/Theme.Material.Light.Dialog.NoActionBar"
+      android:configChanges="orientation|screenSize|keyboardHidden"/>
+    <activity android:name="com.tripounity.TripoPickerActivity"
+      android:exported="false" android:theme="@android:style/Theme.Translucent.NoTitleBar"
+      android:configChanges="orientation|screenSize|keyboardHidden"/>
+  </application>
+</manifest>

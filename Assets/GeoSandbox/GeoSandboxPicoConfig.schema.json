@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GeoSandbox PICO Spatial application configuration",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "targetEnvironment", "provider", "cesiumIonToken", "cesiumIonAssetId", "pico"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "targetEnvironment": { "const": "PICO_SPATIAL" },
+    "provider": { "const": "CesiumIon" },
+    "cesiumIonToken": {
+      "type": "string",
+      "pattern": "^\\S*$",
+      "description": "Your Cesium ion token with assets:read and geocode scopes. Empty means use the settings asset or runtime input."
+    },
+    "cesiumIonAssetId": { "type": "integer", "minimum": 1 },
+    "pico": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["platform", "architecture", "scriptingBackend", "graphicsApi", "minSdkVersion", "spaceType", "enableSpatialAdapter"],
+      "properties": {
+        "platform": { "const": "Android" },
+        "architecture": { "const": "ARM64" },
+        "scriptingBackend": { "const": "IL2CPP" },
+        "graphicsApi": { "const": "Vulkan" },
+        "minSdkVersion": { "type": "integer", "minimum": 29 },
+        "spaceType": { "const": "Unconstrained" },
+        "enableSpatialAdapter": { "const": true }
+      }
+    }
+  }
+}
